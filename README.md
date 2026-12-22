@@ -32,17 +32,19 @@ status: open to opportunities ✔
 | Project | Description | Stack | Role |
 |---------|-------------|-------|------|
 | **Lyon Data** | Self-hosted data platform for the city of Lyon: public transport, bike share, weather, air quality and energy. Collected every few minutes, checked by 120+ data tests, kept as history and shown live. | Python, Dagster, dbt, PostgreSQL / PostGIS, Next.js, Docker | Solo |
-| [**bymelonails.fr**](https://bymelonails.fr) | Booking website of a nail studio in Lyon, live in production. | React, Vite, REST, Cloudflare | DevOps |
+| [**bymelonails.fr**](https://bymelonails.fr) | Booking website of a nail studio in Lyon, live in production. | React, Node.js / Express, PostgreSQL, Docker, Cloudflare | Solo |
 | [**halosta.fr**](https://halosta.fr/en) | My portfolio, which reads like a terminal session. The prompt at the bottom of the page works: type `help`. | Next.js, TypeScript, Payload CMS, PostgreSQL, Docker | Solo |
 | [**ping_game**](https://github.com/rara669/ping_game) | A small game. | C, SDL | Solo |
 
-**At EPITA**, on my own and in C. The code belongs to the school, so it isn't public, but I'm happy to talk about it.
+**At EPITA.** The code isn't public, but I'm happy to talk about it.
 
-| Project | Description |
-|---------|-------------|
-| **ASan** | Memory-error detector modelled on AddressSanitizer |
-| **mini-git** | Reimplementation of the core git commands |
-| **mini-make** | Reimplementation of make: Makefile rules and dependencies |
+| Project | Description | Stack | Role |
+|---------|-------------|-------|------|
+| **Captcha** | Tells humans from bots. My part: anti-AI image filters, image-selection challenges and proof of work | Rust, Actix-web, Yew | Team of 4 |
+| **OCR** | Reads a crossword grid and solves it. My part: letter detection and data cleaning | C | Team of 4 |
+| **ASan** | Memory-error detector modelled on AddressSanitizer | C | Solo |
+| **mini-git** | Reimplementation of the core git commands | C | Solo |
+| **mini-make** | Reimplementation of make: Makefile rules and dependencies | C | Solo |
 
 ## `> tech_stack`
 
@@ -104,7 +106,7 @@ status: open to opportunities ✔
 | Engineering degree in computer science (3rd year) | EPITA Lyon | 2023 – present |
 | French general baccalaureate | Lycée Saint-Victor, Valence | 2020 – 2023 |
 
-**Spoken languages:** French and Romanian (native), English (TOEIC 800), Spanish (A2), German (A1)
+**Spoken languages:** French and Romanian (native), English (estimated B2, practice TOEIC 800), Spanish (A2), German (A1)
 
 ## `> interests`
 
